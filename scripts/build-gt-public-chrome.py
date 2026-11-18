@@ -9,10 +9,10 @@ PAGES = [
     'index.html', 'preservation-mechanical-services.html', 'gt-stewardship.html',
     'auction-preparation-listing-support.html', 'services/preservation-cleaning/index.html',
     'paint-correction-leonardtown-md.html', 'ceramic-coating-leonardtown-md.html',
-    'undercarriage-preservation-leonardtown-md.html', 'founders-letter.html', 'privacy-policy.html',
+    'undercarriage-preservation-leonardtown-md.html', 'founders-letter.html', 'privacy-policy.html', 'terms-of-service.html',
     'gallery/index.html', 'process/index.html', 'philosophy/index.html', 'expectations/index.html',
     'faq/index.html', 'consultation/index.html',
-    'blog/1988-porsche-911-dry-ice-cleaning.html', 'blog/2013-porsche-cayenne-lanolin-undercoating.html'
+    'blog/2002-toyota-tundra-woolwax-undercoating.html', 'blog/1988-porsche-911-dry-ice-cleaning.html', 'blog/2013-porsche-cayenne-lanolin-undercoating.html'
 ]
 
 def build():
